@@ -1,0 +1,9 @@
+private void btnContarActionPerformed(java.awt.event.ActionEvent evt) {                                          
+        // TODO add your handling code here:
+        int cc = 0;
+        String contagem = "";
+        while (cc<10) {
+            contagem += cc + " ";
+            cc++;
+        }
+        lblContagem.setText(contagem);
